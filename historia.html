@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="shortcut icon" href="logo.ico" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAPIBARA CAFÉ</title>
+  <style>
+    /* ====== ESTILOS GENERALES ====== */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    header {
+       background-color: #0d6efd;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-container img {
+      height: 40px;
+      width: 40px;
+      object-fit: contain;
+      border-radius: 50%;
+      background-color: white; /* opcional para contraste */
+      padding: 3px;
+    }
+
+    .logo-text {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+
+
+    /* ====== MENÚ DE NAVEGACIÓN ====== */
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffc107;
+    }
+
+    /* ====== BOTÓN HAMBURGUESA ====== */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      background-color: white;
+      height: 3px;
+      width: 25px;
+      margin: 4px 0;
+      border-radius: 2px;
+    }
+
+    /* ====== CONTENIDO PRINCIPAL ====== */
+    .contenido {
+      padding: 30px;
+      text-align: center;
+    }
+
+    /* ====== RESPONSIVO ====== */
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #0d6efd;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      nav ul li {
+        text-align: center;
+        margin: 15px 0;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="logo-container">
+      <img src="logo.png" alt="Logo del sitio">
+      <span class="logo-text">CAPIBARA CAFÉ</span>
+    </div>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="conecpto.html">CONCEPTO</a></li>
+        <li><a href="historia.html">HISTORIA</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="productos.html">PRODUCTOS</a></li>
+        <li><a href="contacto.html">CONTACTO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contenido">
+    <h1>Historia</h1>
+    <p>&nbsp;</p>
+    <p>SOMOS UNA EMPRESA 100% TAPACHULTECA, CREADA PARA DIFUNDIR Y DAR A CONOCER A ESTAS GRANDES CRIATURAS. FOMENTANDO A CREAR CONCIENCIA EN CUIDAR ESTOS ANIMALITOS Y EVITAR SU EXTINCION DEL PLANETA, ADEMAS DE PLASMAR EN CADA UNO DE NUESTROS PRODUCTOS LA REPRESENTATIVA IMAGEN DE NUESTRO ANIMALITO.</p>
+    <p>AL OBSERVAR QUE A UN GRAN NUMERO DE PERSONAS SE ENCARIÑARON CON ESTAS LINDAS CRIATURAS Y CON LA FINALIDAD DE EVITAR QUE LAS PERSONAS COMPREN ESTOS SERES VIVOS, YA QUE SON ANIMALITOS EXOTICOS Y ES LEGAL TENERLOS EN</p>
+    <p>TODO SURGIÓ COMO UNA MICRO EMPRESA, QUE NOS DEDICÁBAMOS A VENDER LOS PRODUCTOS DE MANERA LOCAL, ACTUALMENTE DISTRIBUIMOS EN TODA LA REPUBLICA.</p>
+    <p>&nbsp;</p>
+
+
+
+
+    <p>&nbsp;</p>
+
+
+
+
+
+
+  </section>
+	
+	
+	WEB MASTER: MARIA ELIZABETH WONG MENDEZ.
+
+  <script>
+    // ====== SCRIPT DEL MENÚ RESPONSIVO ======
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
+
+

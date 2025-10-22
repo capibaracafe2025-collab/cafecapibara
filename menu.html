@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="shortcut icon" href="logo.ico" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAPIBARA CAFÉ</title>
+  <style>
+    /* ====== ESTILOS GENERALES ====== */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #0d6efd;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-container img {
+      height: 40px;
+      width: 40px;
+      object-fit: contain;
+      border-radius: 50%;
+      background-color: white; /* opcional para contraste */
+      padding: 3px;
+    }
+
+    .logo-text {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+
+
+    /* ====== MENÚ DE NAVEGACIÓN ====== */
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffc107;
+    }
+
+    /* ====== BOTÓN HAMBURGUESA ====== */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      background-color: white;
+      height: 3px;
+      width: 25px;
+      margin: 4px 0;
+      border-radius: 2px;
+    }
+
+    /* ====== CONTENIDO PRINCIPAL ====== */
+    .contenido {
+      padding: 30px;
+      text-align: center;
+    }
+
+    /* ====== RESPONSIVO ====== */
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #0d6efd;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      nav ul li {
+        text-align: center;
+        margin: 15px 0;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+   <div class="logo-container">
+      <img src="logo.png" alt="Logo del sitio">
+      <span class="logo-text">CAPIBARA CAFÉ</span>
+    </div>
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">INICIO</a></li>
+        <li><a href="conecpto.html">CONCEPTO</a></li>
+        <li><a href="historia.html">HISTORIA</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="productos.html">PRODUCTOS</a></li>
+        <li><a href="contacto.html">CONTACTO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contenido">
+    <h1>Menu</h1>
+    <p>CHILAQUILES (NATURALES, POLLO CARNE, ASADA, HUEVO)<br>
+      TORTA DE CHILAQUILES CON MILANESA<br>
+      TORTA CUBANA<br>
+      TORTA DE POLLO<br>
+      TORTA DE PIERNA DE RES<br>
+      TORTA DE SALCHICHA<br>
+      MOLLETES<br>
+      BAGUETTE DE POLLO<br>
+      BAGUETTE ESPAÑOL.<br>
+      BAGUETE ITALIANO<br>
+      HAMBURGUESA<br>
+      HAMBURGUESA HAWAIANA<br>
+      HAMBURGUESA DEL MAR<br>
+      HAMBURGUESA ITALIANA<br>
+      ALITAS O BONELESS ()<br>
+      HUEVOS (REVUELTOS, MOTULEÑOS, CON CHORIZO, JAMON, LONGANIZA)<br>
+    OMELETE</p>
+    <p>BEBIDAS CALIENTES<br>
+      TE CHAI<br>
+      TE DE FRUTOS ROJOS<br>
+      TE DE COCA<br>
+      TE MACHA.<br>
+      EXPRESO: UN TRAGO DE CAFÉ CONCENTRADO Y LA BASE DE MUCHAS OTRAS BEBIDAS.<br>
+      AMERICANO: UN EXPRESO MEZCLADO CON AGUA CALIENTE.<br>
+      LATTE: UN EXPRESO CON LECHE VAPORIZADA Y UNA FINA CAPA DE ESPUMA.<br>
+      CAPUCHINO: UN EXPRESO CON LECHE VAPORIZADA Y UNA CAPA GRUESA DE ESPUMA.<br>
+      MACCHIATO: UN EXPRESO "MANCHADO" CON UNA PEQUEÑA CANTIDAD DE LECHE O ESPUMA.<br>
+      MOCHA: UN LATTE O CAPUCHINO AL QUE SE LE AÑADE CHOCOLATE.<br>
+      CORTADO: UN EXPRESO CON UNA CANTIDAD DE LECHE CALIENTE PARA REDUCIR SU ACIDEZ.<br>
+    FLAT WHITE: SIMILAR AL LATTE, PERO CON UNA CAPA DE ESPUMA MÁS FINA Y ATERCIOPELADA.</p>
+    <p><strong>BEBIDAS FRÍAS</strong><br>
+      FRAPPÉ O FRAPPUCCINO: BEBIDA GRANIZADA HECHA CON CAFÉ, HIELO Y LECHE O UNA BEBIDA VEGETAL.<br>
+      CAFÉ HELADO: CAFÉ FRÍO, A MENUDO CON HIELO Y A VECES LECHE, PARA UN SABOR REFRESCANTE.<br>
+      AFFOGATO: UN POSTRE QUE CONSISTE EN UNA BOLA DE HELADO CUBIERTA CON UN SHOT DE EXPRESO CALIENTE<br>
+      REFRESCOS EMBOTELLADOS<br>
+      <strong>AGUA MINERAL</strong><br>
+    AGUAS DE FRUTAS NATURALES (FRUTAS DE TEMPORADA)</p>
+    <p><strong>BEBIDAS CON ALCOHOL</strong><br>
+      CAFÉ IRLANDÉS: CAFÉ CALIENTE MEZCLADO CON WHISKY IRLANDÉS Y CORONADO CON CREMA BATIDA.<br>
+      CAFFÈ CORRETTO: UN ESPRESSO CON UN CHORRITO DE LICOR COMO GRAPA O BRANDY.<br>
+    CAFÉ ENVENENA'O: UN ESPRESSO CON UN TOQUE DE ALCOHOL DE ALTA GRADUACIÓN COMO RON O TEQUILA.</p>
+    <p><strong>POSTRES:</strong><br>
+      PASTEL DE TRES LECHES: UN PASTEL QUE ABSORBE TRES TIPOS DE LECHE.<br>
+      PASTEL RED VELVET: CONOCIDO POR SU VIBRANTE COLOR ROJO Y SABOR LIGERAMENTE ACHOCOLATADO.<br>
+      TIRAMISÚ: UN POSTRE ITALIANO CON CAPAS DE BIZCOCHO EMPAPADO EN CAFÉ, CREMA Y CACAO.<br>
+      CHEESECAKE: UN PASTEL DE QUESO SUAVE, ORIGINARIO DE LOS ESTADOS UNIDOS.<br>
+      PASTEL SACHERTORTE: UNA TARTA DE CHOCOLATE AUSTRÍACA.<br>
+      PASTEL DE MIL HOJAS: UN PASTEL CON CAPAS FINAS DE MASA DE HOJALDRE.</p>
+    <p>&nbsp;</p>
+
+
+
+
+    <p>&nbsp;</p>
+
+
+
+
+
+
+  </section>
+	
+	
+	WEB MASTER: MARIA ELIZABETH WONG MENDEZ.
+
+  <script>
+    // ====== SCRIPT DEL MENÚ RESPONSIVO ======
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
+
+
